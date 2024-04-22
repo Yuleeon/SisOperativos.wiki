@@ -1,3 +1,3 @@
-Wiki para descripcion y practicas para sistemas Operativos
+Repositorio para descripción de proyectos y practicas para la materia de sistemas Operativos
 Wiki para los contenidos de la materia de sistemas operativos.
-* Info
+* Informacion
